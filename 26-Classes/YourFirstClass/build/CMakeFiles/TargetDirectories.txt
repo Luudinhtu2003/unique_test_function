@@ -1,0 +1,3 @@
+/mnt/f/Tu_workspace/cpp_tutorial/26-Classes/YourFirstClass/build/CMakeFiles/rooster.dir
+/mnt/f/Tu_workspace/cpp_tutorial/26-Classes/YourFirstClass/build/CMakeFiles/edit_cache.dir
+/mnt/f/Tu_workspace/cpp_tutorial/26-Classes/YourFirstClass/build/CMakeFiles/rebuild_cache.dir
